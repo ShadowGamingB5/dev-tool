@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/tests/">
+    <Project Path="tests/DevTool.Core.Tests/DevTool.Core.Tests.csproj" />
+    <Project Path="tests/DevTool.IntegrationTests/DevTool.IntegrationTests.csproj" />
+  </Folder>
+  <Project Path="DevTool.Command/DevTool.Command.csproj" />
+  <Project Path="DevTool.Core/DevTool.Core.csproj" />
+  <Project Path="DevTool.Hosting/DevTool.Hosting.csproj" />
+  <Project Path="DevTool.Infrastructure/DevTool.Infrastructure.csproj" />
+  <Project Path="DevTool.Plugins.Abstractions/DevTool.Plugins.Abstractions.csproj" />
+  <Project Path="DevTool.Terminal/DevTool.Terminal.csproj" />
+</Solution>
